@@ -1,0 +1,8 @@
+data/
+features/
+datasets/
+osv5m_local/
+photo-geolocation-data/
+*.npz
+*.pt
+.ipynb_checkpoints/
