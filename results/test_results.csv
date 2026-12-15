@@ -1,0 +1,5 @@
+model,mean_km,median_km,within_25km_%,within_200km_%,within_750km_%,within_2500km_%,geoscore,country_acc_%
+oracle (ceiling),276.9,187.4,2.1,53.1,94.3,99.9,4216.9,78.7
+most common cell,9095.9,9531.2,0.0,0.1,2.4,15.9,357.4,11.4
+nearest neighbour,4476.6,2166.2,4.9,16.8,31.4,52.9,1831.4,34.9
+"linear head, weighted top-5 (final)",3945.0,1523.5,0.6,15.4,36.7,59.3,2025.7,38.9
