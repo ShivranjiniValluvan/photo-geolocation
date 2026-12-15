@@ -6,3 +6,5 @@ photo-geolocation-data/
 *.npz
 *.pt
 .ipynb_checkpoints/
+__pycache__/
+*.pyc
