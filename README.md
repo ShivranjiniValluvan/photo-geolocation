@@ -88,6 +88,7 @@ models_and_experiments.ipynb   cells, baselines, models, experiments (validation
 test_and_error_analysis.ipynb  final test run, errors by country
 src/geo.py                     helper functions (distance, geoscore, ...)
 results/                       result tables as CSV
+figures/                       charts from the notebooks
 requirements.txt               libraries and versions
 ```
 
